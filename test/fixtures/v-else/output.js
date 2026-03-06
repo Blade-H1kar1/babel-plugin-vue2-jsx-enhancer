@@ -1,0 +1,1 @@
+const render = () => <div>{a ? <span>yes</span> : <span>no</span>}</div>;
